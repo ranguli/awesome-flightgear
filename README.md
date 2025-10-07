@@ -12,11 +12,17 @@
 
 
 ## Table of Contents
+- [Project and Organization Links](#project-and-organization-links)
 - [Aircraft](#aircraft)
 - [Addons](#addons)
 - [Tools](#tools)
 - [Other Projects](#other-projects)
 - [About](#about)
+
+## Project and Organization Links
+
+- [FlightGear GitLab Organization](https://gitlab.com/flightgear) - The official FlightGear organization on GitLab, hosting core simulator code and related projects.
+
 ## Aircraft
 
 ### General Aviation
@@ -49,7 +55,6 @@
 
 - 🥇 [FlightGear Multiplayer Map (µ)](https://github.com/t3r/mpmap.js) - A nice, decently modern web-based multiplayer map for FlightGear. Built with NodeJS. View a live demo [here!](https://mpmap03.flightgear.org/)
 - 🥇 [Hunter](https://gitlab.com/vanosten/hunter) - A military combat scenario generator for FlightGear.
-
 
 ## About
 
